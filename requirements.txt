@@ -1,0 +1,30 @@
+# Data Science
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+scipy
+jupyter
+notebook
+ipykernel
+
+# Data Engineering
+pyspark
+delta-spark
+sqlalchemy
+pyodbc
+requests
+fsspec
+adlfs
+
+# Azure SDKs
+azure-identity
+azure-storage-blob
+azure-storage-file-datalake
+azure-cosmos
+azure-keyvault-secrets
+azure-servicebus
+azure-functions
+
+streamlit

@@ -1,0 +1,18 @@
+{
+  "recommendations": [
+    "ms-vscode.vscode-node-azure-pack",
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-toolsai.jupyter",
+    "ms-mssql.mssql",
+    "ms-azure-devops.azure-pipelines",
+    "ms-azuretools.vscode-bicep",
+    "ms-azuretools.vscode-docker",
+    "mechatroner.rainbow-csv",
+    "redhat.vscode-yaml",
+    "google.colab",
+    "grapecity.gc-excelviewer",
+    "charliermarsh.ruff",
+    "tamasfe.even-better-toml"
+  ]
+}
